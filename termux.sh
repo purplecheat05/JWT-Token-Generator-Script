@@ -9,7 +9,7 @@ pip install requests
 echo "📁 Setting up script..."
 SCRIPT_DIR=$HOME/jwt-gen-tool
 mkdir -p "$SCRIPT_DIR"
-curl -o "$SCRIPT_DIR/main.py" https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/main.py
+curl -o "$SCRIPT_DIR/main.py" https://raw.githubusercontent.com/purplecheat05/JWT-Token-Generator-Script/refs/heads/main/main.py
 
 echo "✅ Installed at $SCRIPT_DIR"
 
